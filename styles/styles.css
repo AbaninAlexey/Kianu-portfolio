@@ -107,6 +107,10 @@
   gap: 48px 16px;
 }
 
+.advantages__title {
+  line-height: 117%;
+}
+
 .advantage {
   display: grid;
   row-gap: 16px;
@@ -137,6 +141,7 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 16px;
+  flex-wrap: wrap;
 }
 
 .project__link {
