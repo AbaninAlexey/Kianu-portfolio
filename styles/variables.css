@@ -1,0 +1,21 @@
+:root {
+  --color-white: #ffffff;
+  --color-red: #ec1f46;
+  --color-red-dark: #ce1c3e;
+  --color-blue: #1b2944;
+  --color-blue-dark: #141f35;
+  --color-yellow: #ffbb01;
+  --color-yellow-dark: #b68500;
+  --color-yellow-light: #ffc41d;
+  --color-gray: #f8f8f8;
+  --color-gray-dark: #949494;
+
+  --container-width: 944px;
+  --container-padding-x: 168px;
+
+  --section-padding-y: 88px;
+
+  --transition-duration: 0.2s;
+
+  --border-radius: 6px;
+}
